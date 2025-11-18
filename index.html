@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>二枪牌皮肤抗菌剂 | 二枪，只需要两枪 | 日常皮肤抗菌合作页面</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO 描述 -->
+  <meta
+    name="description"
+    content="二枪牌皮肤抗菌剂合作页面：面向东南亚、南亚及非洲南部市场，围绕脚气、灰指甲等相关致病真菌引起的皮肤问题场景，提供日常皮肤清洁与抗菌防护类产品介绍与渠道合作信息。本品为日化类皮肤抗菌产品，不是药品或医疗器械，不用于诊断、治疗或预防任何疾病。"
+  />
+
+  <!-- SEO 关键词 -->
+  <meta
+    name="keywords"
+    content="二枪牌皮肤抗菌剂, 二枪牌, 皮肤抗菌剂, 脚气致病真菌, 灰指甲致病真菌, 皮肤抗菌护理, 皮肤清洁与抗菌防护, 脚气灰指甲相关真菌, 日常皮肤抗菌产品"
+  />
+
+  <!-- 允许搜索引擎收录 -->
+  <meta name="robots" content="index,follow" />
+
+  <!-- 分享卡片（微信/社交平台） -->
+  <meta
+    property="og:title"
+    content="二枪牌皮肤抗菌剂 | 二枪，只需要两枪 | 日常皮肤抗菌合作页面"
+  />
+  <meta
+    property="og:description"
+    content="二枪牌皮肤抗菌剂：围绕脚气、灰指甲等相关致病真菌的皮肤应用场景，为合作伙伴提供日常皮肤清洁与抗菌防护类产品及渠道合作模式。本品非药品、非医疗器械。"
+  />
+  <meta property="og:type" content="website" />
+  <!-- 上线到 GitHub Pages 后，可以把这一行改成真实网址 -->
+  <!-- <meta property="og:url" content="https://你的GitHub用户名.github.io/erqiang_site/"> -->
+  <meta property="og:image" content="assets/product1.jpg" />
+  <meta property="og:locale" content="zh_CN" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f6f2f1;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* 顶部导航 */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(33, 17, 12, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 6vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fef3c7;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+    .main-nav {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+      color: #f9fafb;
+    }
+    .main-nav a {
+      position: relative;
+      padding-bottom: 4px;
+      cursor: pointer;
+    }
+    .main-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 0; height: 2px;
+      background: #fbbf24;
+      transition: width 0.2s ease;
+    }
+    .main-nav a:hover::after { width: 100%; }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-select {
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 250, 251, 0.7);
+      font-size: 13px;
+      background: rgba(17, 24, 39, 0.4);
+      color: #f9fafb;
+      cursor: pointer;
+    }
+
+    /* 顶部红金区域 */
+    .hero {
+      background: radial-gradient(circle at top left, #fbbf24 0%, #b91c1c 45%, #111827 100%);
+      padding: 40px 6vw 34px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 40px;
+      color: #fef9c3;
+    }
+    .hero-text { max-width: 560px; }
+    .hero-kicker {
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.9;
+      margin-bottom: 8px;
+    }
+    .hero-title {
+      font-size: clamp(26px, 3vw, 32px);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .hero-subtitle {
+      font-size: 14px;
+      opacity: 0.94;
+      margin-bottom: 16px;
+    }
+    .hero-slogan {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .hero-slogan span {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(252, 211, 77, 0.85);
+      margin-right: 8px;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .hero-badge {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(252, 211, 77, 0.5);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-card {
+      background: rgba(17, 24, 39, 0.94);
+      border-radius: 18px;
+      padding: 18px 18px 20px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(252, 211, 77, 0.3);
+    }
+    .hero-card-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #fef3c7;
+    }
+    .hero-card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      font-size: 12px;
+      color: #e5e7eb;
+    }
+    .hero-pill {
+      padding: 8px 9px;
+      border-radius: 12px;
+      background: rgba(31, 41, 55, 0.8);
+      border: 1px solid rgba(156, 163, 175, 0.8);
+    }
+    .hero-pill-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #9ca3af;
+      margin-bottom: 2px;
+    }
+    .hero-pill-value {
+      font-size: 12px;
+      color: #f9fafb;
+      font-weight: 500;
+    }
+
+    /* 主体 */
+    main { padding: 32px 6vw 40px; }
+
+    .section {
+      max-width: 1080px;
+      margin: 0 auto 28px;
+      padding: 22px 20px;
+      border-radius: 18px;
+      background: #ffffff;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+    .section-header { margin-bottom: 12px; }
+    .section-kicker {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #9a3412;
+      margin-bottom: 4px;
+    }
+    .section-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+    .section-desc {
+      font-size: 14px;
+      color: #4b5563;
+    }
+    .section-body {
+      font-size: 14px;
+      color: #111827;
+      margin-top: 4px;
+    }
+
+    .section-alt {
+      background: linear-gradient(145deg, #7f1d1d 0%, #b91c1c 40%, #111827 100%);
+      border: none;
+      color: #fef3c7;
+    }
+    .section-alt .section-kicker { color: #fed7aa; }
+    .section-alt .section-title { color: #fef3c7; }
+    .section-alt .section-desc { color: #fee2e2; }
+    .section-alt .section-body { color: #fefefe; }
+
+    /* 产品展示 */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 8px;
+    }
+    .product-card {
+      background: rgba(248, 250, 252, 0.96);
+      border-radius: 14px;
+      padding: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 30px rgba(15, 23, 42, 0.18);
+      border-color: #f97316;
+    }
+    .product-image-wrapper {
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ffffff;
+      min-height: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .product-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #111827;
+    }
+    .product-desc {
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .product-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .tag {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+
+    /* 联系方式 */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 18px;
+      align-items: flex-start;
+      margin-top: 6px;
+    }
+    .contact-list { list-style: none; font-size: 14px; }
+    .contact-list li { margin-bottom: 8px; }
+    .contact-label { font-weight: 500; margin-right: 4px; }
+
+    .wechat-card {
+      background: #fef3c7;
+      border-radius: 14px;
+      padding: 12px;
+      border: 1px dashed rgba(217, 119, 6, 0.9);
+      text-align: center;
+      font-size: 12px;
+      color: #78350f;
+    }
+    .wechat-image {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 8px;
+      border-radius: 12px;
+      background: repeating-linear-gradient(
+        45deg,
+        #fde68a,
+        #fde68a 6px,
+        #fef9c3 6px,
+        #fef9c3 12px
+      );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .wechat-image span {
+      font-size: 11px;
+      color: #b45309;
+    }
+
+    /* 底部 */
+    .footer {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 20px 24px;
+      font-size: 11px;
+      color: #6b7280;
+      text-align: center;
+    }
+    .footer-divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(148, 163, 184, 0.7), transparent);
+      margin-bottom: 10px;
+    }
+
+    /* 放大预览弹窗 */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1500;
+    }
+    .lightbox-backdrop.active { display: flex; }
+    .lightbox-content {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #000;
+      position: relative;
+    }
+    .lightbox-image {
+      max-width: 100%;
+      max-height: 90vh;
+      display: block;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 6px;
+      right: 12px;
+      font-size: 26px;
+      color: #ffffff;
+      cursor: pointer;
+      text-shadow: 0 0 8px rgba(0,0,0,0.8);
+    }
+
+    /* 响应式 */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 28px 5vw 24px;
+      }
+      .hero-card { max-width: 380px; margin: 0 auto; }
+      .site-header { padding-inline: 4vw; }
+      .main-nav { display: none; } /* 小屏隐藏顶部导航文字 */
+      .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      main { padding-inline: 4vw; }
+      .section { padding: 18px 14px; }
+      .contact-grid { grid-template-columns: minmax(0, 1fr); }
+      .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="logo" data-i18n="site_logo">二枪牌 · 皮肤抗菌剂</div>
+    <nav class="main-nav">
+      <a href="#about" data-i18n="nav_about">关于我们</a>
+      <a href="#products" data-i18n="nav_products">产品展示</a>
+      <a href="#services" data-i18n="nav_services">我们的服务</a>
+      <a href="#contact" data-i18n="nav_contact">联系我们</a>
+    </nav>
+    <div class="header-right">
+      <select id="languageSelect" class="lang-select">
+        <option value="zh-CN">简体中文</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- 顶部红金品牌区 -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-kicker" data-i18n="hero_kicker">
+        GLOBAL PARTNER INVITATION
+      </div>
+      <h1 class="hero-title" data-i18n="hero_title">
+        二枪牌皮肤抗菌剂 · 渠道合作与品牌联营
+      </h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">
+        二枪牌皮肤抗菌剂围绕脚气、灰指甲等相关致病真菌引起的皮肤问题场景设计，用于日常皮肤清洁与抗菌防护。本页面仅用于产品与合作信息展示，本品不是药品或医疗器械，不构成医疗建议或疗效承诺。
+      </p>
+      <div class="hero-slogan">
+        <span data-i18n="slogan1">二枪，只需要两枪</span>
+        <span data-i18n="slogan2">二枪，不需要第三枪</span>
+      </div>
+      <div class="hero-badges">
+        <span class="hero-badge" data-i18n="badge_region">
+          🌏 重点区域：东南亚 · 南亚 · 非洲南部
+        </span>
+        <span class="hero-badge" data-i18n="badge_type">
+          🧴 产品类型：日常皮肤抗菌类液体产品
+        </span>
+        <span class="hero-badge" data-i18n="badge_partner">
+          🤝 合作模式：渠道合作 / 区域代理 / 品牌联营
+        </span>
+      </div>
+    </div>
+
+    <aside class="hero-card">
+      <div class="hero-card-title" data-i18n="hero_card_title">
+        产品关键信息（示意）
+      </div>
+      <div class="hero-card-grid">
+        <div class="hero-pill">
+          <div class="hero-pill-label" data-i18n="pill_category_label">PRODUCT CATEGORY</div>
+          <div class="hero-pill-value" data-i18n="pill_category_value">
+            皮肤抗菌类液体产品
+          </div>
+        </div>
+        <div class="hero-pill">
+          <div class="hero-pill-label" data-i18n="pill_position_label">POSITIONING</div>
+          <div class="hero-pill-value" data-i18n="pill_position_value">
+            日常场景使用 · 辅助防护
+          </div>
+        </div>
+        <div class="hero-pill">
+          <div class="hero-pill-label" data-i18n="pill_market_label">MARKETS</div>
+          <div class="hero-pill-value" data-i18n="pill_market_value">
+            东南亚 / 南亚 / 非洲南部
+          </div>
+        </div>
+        <div class="hero-pill">
+          <div class="hero-pill-label" data-i18n="pill_notice_label">NOTICE</div>
+          <div class="hero-pill-value" data-i18n="pill_notice_value">
+            非药品 · 非医疗器械
+          </div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <main>
+    <!-- 关于我们 -->
+    <section id="about" class="section">
+      <header class="section-header">
+        <div class="section-kicker" data-i18n="about_kicker">ABOUT US</div>
+        <h2 class="section-title" data-i18n="about_title">关于我们</h2>
+        <p class="section-desc" data-i18n="about_desc">
+          以脚气、灰指甲等相关致病真菌引起的皮肤问题场景为出发点，研发适合日常使用的皮肤抗菌类产品，是我们的长期方向。
+        </p>
+      </header>
+      <div class="section-body" data-i18n="about_body">
+        二枪牌皮肤抗菌剂与天世丽皮肤抗菌剂同源，配方方向与产品定位保持一致，均围绕脚气和灰指甲等常见问题所涉及的相关致病真菌场景，提供日常皮肤清洁与抗菌防护支持。我们专注于产品稳定性、使用便捷性以及渠道合作伙伴的长期价值。<br /><br />
+        在受控条件下的实验室体外试验中，产品对部分常见真菌在短时间内表现出较高的杀灭率（例如“1 分钟杀灭率可达 ＞99.999%”等数据，均来自企业内部检测，仅作为技术资料展示）。实际使用效果可能因环境、肤质及使用方式等因素而有所差异，本品不作为药品或医疗器械使用，也不构成对任何疾病的诊断或治疗承诺。<br /><br />
+        “二枪，只需要两枪”“二枪，不需要第三枪”为二枪牌的品牌宣传用语，用于强调品牌记忆点与使用场景想象，并非对实际使用效果的保证或医疗承诺。
+      </div>
+    </section>
+
+    <!-- 产品展示：8 个包装 -->
+    <section id="products" class="section section-alt">
+      <header class="section-header">
+        <div class="section-kicker" data-i18n="products_kicker">PRODUCT LINEUP</div>
+        <h2 class="section-title" data-i18n="products_title">产品展示（八款包装）</h2>
+        <p class="section-desc" data-i18n="products_desc">
+          以下展示二枪牌皮肤抗菌剂的八款包装方案，可根据不同国家和地区的法规要求调整外包装文字与语言。点击任意图片可放大预览。
+        </p>
+      </header>
+      <div class="section-body">
+        <div class="product-grid">
+          <article class="product-card" data-image="assets/product1.jpg" data-title="二枪牌皮肤抗菌剂包装1">
+            <div class="product-image-wrapper">
+              <img src="assets/product1.jpg" alt="二枪牌皮肤抗菌剂包装1" />
+            </div>
+            <h3 class="product-title" data-i18n="p1_title">红金经典款</h3>
+            <p class="product-desc" data-i18n="p1_desc">
+              以鲜明红金撞色强调品牌力量感，适合作为主推形象款，用于终端陈列与促销活动。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p1_tag1">主打包装</span>
+              <span class="tag" data-i18n="p1_tag2">高识别度</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product2.jpg" data-title="二枪牌皮肤抗菌剂包装2">
+            <div class="product-image-wrapper">
+              <img src="assets/product2.jpg" alt="二枪牌皮肤抗菌剂包装2" />
+            </div>
+            <h3 class="product-title" data-i18n="p2_title">蓝白清爽款</h3>
+            <p class="product-desc" data-i18n="p2_desc">
+              深蓝与白色曲线设计，传达理性与清爽感，适合药房、商超等专业渠道陈列。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p2_tag1">专业渠道</span>
+              <span class="tag" data-i18n="p2_tag2">清爽形象</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product3.jpg" data-title="二枪牌皮肤抗菌剂包装3">
+            <div class="product-image-wrapper">
+              <img src="assets/product3.jpg" alt="二枪牌皮肤抗菌剂包装3" />
+            </div>
+            <h3 class="product-title" data-i18n="p3_title">深红稳重款</h3>
+            <p class="product-desc" data-i18n="p3_desc">
+              深红与金色渐变组合，适合偏成熟渠道和需要稳重、可靠形象的场景。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p3_tag1">成熟市场</span>
+              <span class="tag" data-i18n="p3_tag2">稳重风格</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product4.jpg" data-title="二枪牌皮肤抗菌剂包装4">
+            <div class="product-image-wrapper">
+              <img src="assets/product4.jpg" alt="二枪牌皮肤抗菌剂包装4" />
+            </div>
+            <h3 class="product-title" data-i18n="p4_title">棕金温和款</h3>
+            <p class="product-desc" data-i18n="p4_desc">
+              棕色与浅金色搭配，更偏温和、亲和的视觉风格，可用于家庭场景与日常陈列。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p4_tag1">家庭场景</span>
+              <span class="tag" data-i18n="p4_tag2">亲和风</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product5.jpg" data-title="二枪牌皮肤抗菌剂包装5">
+            <div class="product-image-wrapper">
+              <img src="assets/product5.jpg" alt="二枪牌皮肤抗菌剂包装5" />
+            </div>
+            <h3 class="product-title" data-i18n="p5_title">亮红动感款</h3>
+            <p class="product-desc" data-i18n="p5_desc">
+              高饱和亮红增强远距离识别度，适合堆头、端架等需要强吸引力的货架位置。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p5_tag1">堆头陈列</span>
+              <span class="tag" data-i18n="p5_tag2">动感形象</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product6.jpg" data-title="二枪牌皮肤抗菌剂包装6">
+            <div class="product-image-wrapper">
+              <img src="assets/product6.jpg" alt="二枪牌皮肤抗菌剂包装6" />
+            </div>
+            <h3 class="product-title" data-i18n="p6_title">黑金高端款</h3>
+            <p class="product-desc" data-i18n="p6_desc">
+              黑金色调突出高端感和力量感，适合重点渠道、礼盒组合或品牌形象展示。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p6_tag1">高端形象</span>
+              <span class="tag" data-i18n="p6_tag2">形象展示</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product7.jpg" data-title="二枪牌皮肤抗菌剂包装7">
+            <div class="product-image-wrapper">
+              <img src="assets/product7.jpg" alt="二枪牌皮肤抗菌剂包装7" />
+            </div>
+            <h3 class="product-title" data-i18n="p7_title">铜金暖色款</h3>
+            <p class="product-desc" data-i18n="p7_desc">
+              铜色系搭配金色线条，营造温暖厚实的视觉感受，适合区域市场定制合作。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p7_tag1">区域定制</span>
+              <span class="tag" data-i18n="p7_tag2">暖色调</span>
+            </div>
+          </article>
+
+          <article class="product-card" data-image="assets/product8.jpg" data-title="二枪牌皮肤抗菌剂包装8">
+            <div class="product-image-wrapper">
+              <img src="assets/product8.jpg" alt="二枪牌皮肤抗菌剂包装8" />
+            </div>
+            <h3 class="product-title" data-i18n="p8_title">黑铜力量款</h3>
+            <p class="product-desc" data-i18n="p8_desc">
+              黑与铜色渐变强调力量与速度感，可用于专卖店、旗舰终端等重点展示位置。
+            </p>
+            <div class="product-tags">
+              <span class="tag" data-i18n="p8_tag1">旗舰终端</span>
+              <span class="tag" data-i18n="p8_tag2">力量感</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 我们的服务 -->
+    <section id="services" class="section">
+      <header class="section-header">
+        <div class="section-kicker" data-i18n="services_kicker">OUR SERVICES</div>
+        <h2 class="section-title" data-i18n="services_title">我们的服务</h2>
+        <p class="section-desc" data-i18n="services_desc">
+          围绕渠道合作与终端动销，我们为合作伙伴提供持续、稳定的支持服务。
+        </p>
+      </header>
+      <div class="section-body" data-i18n="services_body">
+        · 产品咨询与采购服务<br />
+        · 售后服务与产品答疑<br />
+        · 包装语言与合规支持（根据不同国家和地区法规调整外包装文字）
+      </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section">
+      <header class="section-header">
+        <div class="section-kicker" data-i18n="contact_kicker">CONTACT US</div>
+        <h2 class="section-title" data-i18n="contact_title">联系我们</h2>
+        <p class="section-desc" data-i18n="contact_desc">
+          如果您对二枪牌皮肤抗菌剂的产品布局或渠道合作感兴趣，欢迎通过电话、微信或邮箱与我们取得联系。
+        </p>
+      </header>
+      <div class="section-body">
+        <div class="contact-grid">
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label" data-i18n="contact_phone_label">电话：</span>
+              <span data-i18n="contact_phone_value">133 6210 9802</span>
+            </li>
+            <li>
+              <span class="contact-label" data-i18n="contact_wechat_label">微信：</span>
+              <span data-i18n="contact_wechat_value">可添加同手机号微信</span>
+            </li>
+            <li>
+              <span class="contact-label" data-i18n="contact_email_label">邮箱：</span>
+              <span data-i18n="contact_email_value">385252475@qq.com</span>
+            </li>
+            <li>
+              <span class="contact-label" data-i18n="contact_company_label">出品单位：</span>
+              <span data-i18n="contact_company_value">海宁天世丽生物科技有限公司</span>
+            </li>
+            <li>
+              <span class="contact-label" data-i18n="contact_region_label">重点合作区域：</span>
+              <span data-i18n="contact_region_value">东南亚 · 南亚 · 非洲南部</span>
+            </li>
+          </ul>
+
+          <div class="wechat-card">
+            <div class="wechat-image">
+              <span>
+                <img src="./assets/20251118171329_352_101.png" alt="">
+              </span>
+            </div>
+            <div data-i18n="wechat_text">
+              请使用微信添加上述手机号或扫码二维码（上线后替换），备注“二枪合作 + 国家/地区”，以便我们更快为您匹配对应市场的跟进人员。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 底部 -->
+  <footer class="footer">
+    <div class="footer-divider"></div>
+    <div data-i18n="footer_disclaimer">
+      免责声明：本页面仅用于介绍二枪牌皮肤抗菌剂产品信息与合作模式，不构成任何形式的医疗建议或功效承诺。本品不是药品，不用于诊断、治疗、缓解或预防任何疾病。不同国家和地区的法规要求可能存在差异，实际包装与说明以当地合规版本为准。
+    </div>
+    <div style="margin-top: 6px;" data-i18n="footer_copyright">
+      © 2025 海宁天世丽生物科技有限公司. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- 放大预览弹窗 -->
+  <div class="lightbox-backdrop" id="lightbox">
+    <div class="lightbox-content">
+      <span class="lightbox-close" id="lightboxClose">×</span>
+      <img src="" alt="" class="lightbox-image" id="lightboxImage" />
+    </div>
+  </div>
+
+  <script>
+    /* 多语言文案（简体中文 + 英文） */
+    const translations = {
+      "zh-CN": {
+        site_logo: "二枪牌 · 皮肤抗菌剂",
+        nav_about: "关于我们",
+        nav_products: "产品展示",
+        nav_services: "我们的服务",
+        nav_contact: "联系我们",
+        hero_kicker: "全球合作邀请",
+        hero_title: "二枪牌皮肤抗菌剂 · 渠道合作与品牌联营",
+        hero_subtitle:
+          "二枪牌皮肤抗菌剂围绕脚气、灰指甲等相关致病真菌引起的皮肤问题场景设计，用于日常皮肤清洁与抗菌防护。本页面仅用于产品与合作信息展示，本品不是药品或医疗器械，不构成医疗建议或疗效承诺。",
+        slogan1: "二枪，只需要两枪",
+        slogan2: "二枪，不需要第三枪",
+        badge_region: "🌏 重点区域：东南亚 · 南亚 · 非洲南部",
+        badge_type: "🧴 产品类型：日常皮肤抗菌类液体产品",
+        badge_partner: "🤝 合作模式：渠道合作 / 区域代理 / 品牌联营",
+        hero_card_title: "产品关键信息（示意）",
+        pill_category_label: "产品类别",
+        pill_category_value: "皮肤抗菌类液体产品",
+        pill_position_label: "产品定位",
+        pill_position_value: "日常场景使用 · 辅助防护",
+        pill_market_label: "目标市场",
+        pill_market_value: "东南亚 / 南亚 / 非洲南部",
+        pill_notice_label: "重要提示",
+        pill_notice_value: "非药品 · 非医疗器械",
+        about_kicker: "ABOUT US",
+        about_title: "关于我们",
+        about_desc:
+          "以脚气、灰指甲等相关致病真菌引起的皮肤问题场景为出发点，研发适合日常使用的皮肤抗菌类产品，是我们的长期方向。",
+        about_body:
+          "二枪牌皮肤抗菌剂与天世丽皮肤抗菌剂同源，配方方向与产品定位保持一致，均围绕脚气和灰指甲等常见问题所涉及的相关致病真菌场景，提供日常皮肤清洁与抗菌防护支持。我们专注于产品稳定性、使用便捷性以及渠道合作伙伴的长期价值。\\n\\n在受控条件下的实验室体外试验中，产品对部分常见真菌在短时间内表现出较高的杀灭率（例如“1 分钟杀灭率可达 ＞99.999%”等数据，均来自企业内部检测，仅作为技术资料展示）。实际使用效果可能因环境、肤质及使用方式等因素而有所差异，本品不作为药品或医疗器械使用，也不构成对任何疾病的诊断或治疗承诺。\\n\\n“二枪，只需要两枪”“二枪，不需要第三枪”为二枪牌的品牌宣传用语，用于强调品牌记忆点与使用场景想象，并非对实际使用效果的保证或医疗承诺。",
+        products_kicker: "PRODUCT LINEUP",
+        products_title: "产品展示（八款包装）",
+        products_desc:
+          "以下展示二枪牌皮肤抗菌剂的八款包装方案，可根据不同国家和地区的法规要求调整外包装文字与语言。点击任意图片可放大预览。",
+        p1_title: "红金经典款",
+        p1_desc:
+          "以鲜明红金撞色强调品牌力量感，适合作为主推形象款，用于终端陈列与促销活动。",
+        p1_tag1: "主打包装",
+        p1_tag2: "高识别度",
+        p2_title: "蓝白清爽款",
+        p2_desc:
+          "深蓝与白色曲线设计，传达理性与清爽感，适合药房、商超等专业渠道陈列。",
+        p2_tag1: "专业渠道",
+        p2_tag2: "清爽形象",
+        p3_title: "深红稳重款",
+        p3_desc:
+          "深红与金色渐变组合，适合偏成熟渠道和需要稳重、可靠形象的场景。",
+        p3_tag1: "成熟市场",
+        p3_tag2: "稳重风格",
+        p4_title: "棕金温和款",
+        p4_desc:
+          "棕色与浅金色搭配，更偏温和、亲和的视觉风格，可用于家庭场景与日常陈列。",
+        p4_tag1: "家庭场景",
+        p4_tag2: "亲和风",
+        p5_title: "亮红动感款",
+        p5_desc:
+          "高饱和亮红增强远距离识别度，适合堆头、端架等需要强吸引力的货架位置。",
+        p5_tag1: "堆头陈列",
+        p5_tag2: "动感形象",
+        p6_title: "黑金高端款",
+        p6_desc:
+          "黑金色调突出高端感和力量感，适合重点渠道、礼盒组合或品牌形象展示。",
+        p6_tag1: "高端形象",
+        p6_tag2: "形象展示",
+        p7_title: "铜金暖色款",
+        p7_desc:
+          "铜色系搭配金色线条，营造温暖厚实的视觉感受，适合区域市场定制合作。",
+        p7_tag1: "区域定制",
+        p7_tag2: "暖色调",
+        p8_title: "黑铜力量款",
+        p8_desc:
+          "黑与铜色渐变强调力量与速度感，可用于专卖店、旗舰终端等重点展示位置。",
+        p8_tag1: "旗舰终端",
+        p8_tag2: "力量感",
+        services_kicker: "OUR SERVICES",
+        services_title: "我们的服务",
+        services_desc:
+          "围绕渠道合作与终端动销，我们为合作伙伴提供持续、稳定的支持服务。",
+        services_body:
+          "· 产品咨询与采购服务\\n· 售后服务与产品答疑\\n· 包装语言与合规支持（根据不同国家和地区法规调整外包装文字）",
+        contact_kicker: "CONTACT US",
+        contact_title: "联系我们",
+        contact_desc:
+          "如果您对二枪牌皮肤抗菌剂的产品布局或渠道合作感兴趣，欢迎通过电话、微信或邮箱与我们取得联系。",
+        contact_phone_label: "电话：",
+        contact_phone_value: "133 6210 9802",
+        contact_wechat_label: "微信：",
+        contact_wechat_value: "可添加同手机号微信",
+        contact_email_label: "邮箱：",
+        contact_email_value: "385252475@qq.com",
+        contact_company_label: "出品单位：",
+        contact_company_value: "海宁天世丽生物科技有限公司",
+        contact_region_label: "重点合作区域：",
+        contact_region_value: "东南亚 · 南亚 · 非洲南部",
+        wechat_placeholder: "这里预留微信二维码图片（后续替换为正式二维码）",
+        wechat_text:
+          "请使用微信添加上述手机号或扫码二维码（上线后替换），备注“二枪合作 + 国家/地区”，以便我们更快为您匹配对应市场的跟进人员。",
+        footer_disclaimer:
+          "免责声明：本页面仅用于介绍二枪牌皮肤抗菌剂产品信息与合作模式，不构成任何形式的医疗建议或功效承诺。本品不是药品，不用于诊断、治疗、缓解或预防任何疾病。不同国家和地区的法规要求可能存在差异，实际包装与说明以当地合规版本为准。",
+        footer_copyright:
+          "© 2025 海宁天世丽生物科技有限公司. All rights reserved."
+      },
+      "en": {
+        site_logo: "ERQIANG · Skin Antiseptic",
+        nav_about: "About Us",
+        nav_products: "Products",
+        nav_services: "Our Services",
+        nav_contact: "Contact",
+        hero_kicker: "GLOBAL PARTNER INVITATION",
+        hero_title:
+          "ERQIANG Skin Antiseptic · Channel Cooperation & Co-branding",
+        hero_subtitle:
+          "ERQIANG Skin Antiseptic is designed for daily skin cleansing and antiseptic care in scenarios related to pathogenic fungi associated with athlete’s foot and onychomycosis. This page is for product and cooperation information only. The product is not a medicine or medical device and does not constitute medical advice or efficacy claims.",
+        slogan1: "ERQIANG – only two shots",
+        slogan2: "ERQIANG – no third shot needed",
+        badge_region:
+          "🌏 Focus regions: Southeast Asia · South Asia · Southern Africa",
+        badge_type: "🧴 Type: Daily skin antiseptic liquid product",
+        badge_partner:
+          "🤝 Models: Channel cooperation / Regional agency / Co-branding",
+        hero_card_title: "Key Product Information (Sample)",
+        pill_category_label: "CATEGORY",
+        pill_category_value: "Skin antiseptic liquid product",
+        pill_position_label: "POSITIONING",
+        pill_position_value: "Daily use · Auxiliary protection",
+        pill_market_label: "MARKETS",
+        pill_market_value:
+          "Southeast Asia / South Asia / Southern Africa",
+        pill_notice_label: "NOTICE",
+        pill_notice_value: "Not a medicine · Not a medical device",
+        about_kicker: "ABOUT US",
+        about_title: "About Us",
+        about_desc:
+          "We focus on daily-use skin antiseptic products around scenarios related to pathogenic fungi associated with athlete’s foot and onychomycosis.",
+        about_body:
+          "ERQIANG Skin Antiseptic shares the same technical origin and positioning as Tianshili Skin Antiseptic, focusing on scenarios involving pathogenic fungi related to athlete’s foot and onychomycosis and providing daily skin cleansing and antiseptic support. We care about product stability, user convenience and the long-term value for our partners.\\n\\nIn controlled in-vitro laboratory tests, the product has shown high kill rates against certain common fungi within a short time (e.g. “1-minute kill rate >99.999%”; these data come from internal testing and are presented as technical information only). Actual experience may vary depending on environment, skin condition and usage method. This product is not a medicine or medical device and does not constitute diagnosis or treatment of any disease.\\n\\n“ERQIANG – only two shots” and “ERQIANG – no third shot needed” are brand slogans used to highlight brand memory and usage imagination, not guarantees of actual effect or medical claims.",
+        products_kicker: "PRODUCT LINEUP",
+        products_title: "Product Showcase (Eight Packs)",
+        products_desc:
+          "Below are eight packaging designs of ERQIANG Skin Antiseptic. Text and languages on the outer box can be adjusted according to local regulations. Click any image to enlarge.",
+        p1_title: "Red–Gold Classic Edition",
+        p1_desc:
+          "Strong red–gold contrast emphasises power and brand recognition, suitable as the key hero pack for display and promotion.",
+        p1_tag1: "Hero pack",
+        p1_tag2: "High visibility",
+        p2_title: "Blue–White Fresh Edition",
+        p2_desc:
+          "Deep blue with white curves delivers a rational and refreshing feeling, ideal for pharmacy and supermarket channels.",
+        p2_tag1: "Professional channel",
+        p2_tag2: "Fresh image",
+        p3_title: "Dark Red Steady Edition",
+        p3_desc:
+          "Dark red with gold gradient creates a steady, reliable image, suitable for mature markets and conservative channels.",
+        p3_tag1: "Mature market",
+        p3_tag2: "Steady style",
+        p4_title: "Brown–Gold Mild Edition",
+        p4_desc:
+          "Brown and light gold bring a warm and friendly look, suitable for family scenarios and daily shelving.",
+        p4_tag1: "Family use",
+        p4_tag2: "Friendly style",
+        p5_title: "Bright Red Dynamic Edition",
+        p5_desc:
+          "High-saturation bright red enhances long-distance recognition, ideal for endcaps and promotional islands.",
+        p5_tag1: "Promotion display",
+        p5_tag2: "Dynamic image",
+        p6_title: "Black–Gold Premium Edition",
+        p6_desc:
+          "Black–gold palette highlights premium and powerful impression, ideal for key channels, gift sets and brand image displays.",
+        p6_tag1: "Premium image",
+        p6_tag2: "Image display",
+        p7_title: "Copper–Gold Warm Edition",
+        p7_desc:
+          "Copper tones with gold lines create a warm and solid visual feeling, suitable for regional customised cooperation.",
+        p7_tag1: "Regional custom",
+        p7_tag2: "Warm tone",
+        p8_title: "Black–Copper Power Edition",
+        p8_desc:
+          "Black with copper gradient emphasises strength and speed, suitable for flagship terminals and specialty stores.",
+        p8_tag1: "Flagship terminal",
+        p8_tag2: "Powerful image",
+        services_kicker: "OUR SERVICES",
+        services_title: "Our Services",
+        services_desc:
+          "We offer continuous and stable support around channel cooperation and sell-out performance.",
+        services_body:
+          "· Product consulting and purchasing support\\n· After-sales service and product Q&A\\n· Packaging language & compliance support (adjusting outer box text according to local regulations)",
+        contact_kicker: "CONTACT US",
+        contact_title: "Contact Us",
+        contact_desc:
+          "If you are interested in ERQIANG Skin Antiseptic or cooperation models, please feel free to contact us by phone, WeChat or email.",
+        contact_phone_label: "Phone:",
+        contact_phone_value: "+86 133 6210 9802",
+        contact_wechat_label: "WeChat:",
+        contact_wechat_value: "Add the same mobile number on WeChat",
+        contact_email_label: "Email:",
+        contact_email_value: "385252475@qq.com",
+        contact_company_label: "Company:",
+        contact_company_value: "Haining Tianshili Biotechnology Co., Ltd.",
+        contact_region_label: "Key regions:",
+        contact_region_value:
+          "Southeast Asia · South Asia · Southern Africa",
+        wechat_placeholder: "WeChat QR placeholder (to be replaced)",
+        wechat_text:
+          "Please add the above mobile number on WeChat or scan the QR code (to be updated later) and remark “ERQIANG + Cooperation + Country/Region” so that we can assign the right team to follow up.",
+        footer_disclaimer:
+          "Disclaimer: This page is for ERQIANG Skin Antiseptic product and cooperation information only and does not constitute medical advice or efficacy claims. The product is not intended to diagnose, treat, cure or prevent any disease. Regulatory requirements may vary by country; actual labels and instructions follow locally compliant versions.",
+        footer_copyright:
+          "© 2025 Haining Tianshili Biotechnology Co., Ltd. All rights reserved."
+      }
+    };
+
+    function applyLanguage(lang) {
+      const pack = translations[lang] || translations["zh-CN"];
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        const text = pack[key];
+        if (text === undefined) return;
+        el.textContent = "";
+        String(text).split("\\n").forEach((part, idx) => {
+          if (idx > 0) el.appendChild(document.createElement("br"));
+          el.appendChild(document.createTextNode(part));
+        });
+      });
+    }
+
+    const langSelect = document.getElementById("languageSelect");
+    if (langSelect) {
+      langSelect.addEventListener("change", (e) => {
+        applyLanguage(e.target.value);
+      });
+    }
+    applyLanguage("zh-CN");
+
+    /* 产品放大预览 */
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImage");
+    const lightboxClose = document.getElementById("lightboxClose");
+
+    if (lightbox && lightboxImg && lightboxClose) {
+      document.querySelectorAll(".product-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const src = card.getAttribute("data-image");
+          const title = card.getAttribute("data-title") || "";
+          lightboxImg.src = src;
+          lightboxImg.alt = title;
+          lightbox.classList.add("active");
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("active");
+        lightboxImg.src = "";
+      }
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && lightbox.classList.contains("active")) {
+          closeLightbox();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
